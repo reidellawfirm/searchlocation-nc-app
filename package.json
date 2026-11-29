@@ -1,0 +1,32 @@
+{
+  "name": "searchlocation_nc_app",
+  "version": "1.0.0",
+  "description": "Open the containing folder from Nextcloud file search results",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "build": "cross-env NODE_ENV=production webpack --config webpack.config.js",
+    "dev": "cross-env NODE_ENV=development webpack --config webpack.config.js",
+    "test": "node --test tests/js/*.test.js",
+    "test:browser": "node tests/browser/global-search.spec.js",
+    "package": "bash scripts/package.sh"
+  },
+  "dependencies": {
+    "@nextcloud/files": "4.1.1",
+    "@nextcloud/router": "3.2.0",
+    "@nextcloud/vue": "9.14.1",
+    "vue": "3.5.45"
+  },
+  "devDependencies": {
+    "@nextcloud/browserslist-config": "3.0.1",
+    "@nextcloud/webpack-vue-config": "7.1.0",
+    "cross-env": "7.0.3",
+    "jsdom": "27.0.1",
+    "playwright": "1.56.1",
+    "webpack": "5.112.2",
+    "webpack-cli": "6.0.1"
+  },
+  "browserslist": [
+    "extends @nextcloud/browserslist-config"
+  ]
+}

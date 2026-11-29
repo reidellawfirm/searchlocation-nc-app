@@ -1,0 +1,17 @@
+/* Nextcloud 34's global SearchResult has no action slot. Keep our sibling
+ * control outside the result link and its click/focus handlers. */
+#unified-search li.result-item > .list-item > .searchlocation-nc-app__actions,
+.unified-search-modal-root li.result-item > .list-item > .searchlocation-nc-app__actions {
+    display: flex;
+    flex: 0 0 var(--default-clickable-area);
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    margin-inline-end: 4px;
+}
+
+#unified-search .searchlocation-nc-app__actions .button-vue,
+.unified-search-modal-root .searchlocation-nc-app__actions .button-vue {
+    min-width: var(--default-clickable-area);
+    min-height: var(--default-clickable-area);
+}
