@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 – 2026-12-29
+
+### Added
+
+- App Store screenshots showing the **Open item location** action in global search.
+
 ## 1.0.0 – 2026-11-28
 
 ### Added

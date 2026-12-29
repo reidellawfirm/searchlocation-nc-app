@@ -10,7 +10,7 @@ The action opens the item's containing folder in the same browser tab and highli
 
 The location is resolved from the current user's file ID on the server. No indexing, background jobs, configuration, or additional file permissions are required.
     ]]></description>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <licence>AGPL-3.0-or-later</licence>
     <author mail="schuyler@reidellawfirm.com">Schuyler "Rocky" Reidel, Reidel Law Firm</author>
     <namespace>SearchLocation</namespace>
@@ -18,6 +18,7 @@ The location is resolved from the current user's file ID on the server. No index
     <website>https://github.com/reidellawfirm/searchlocation-nc-app</website>
     <bugs>https://github.com/reidellawfirm/searchlocation-nc-app/issues</bugs>
     <repository type="git">https://github.com/reidellawfirm/searchlocation-nc-app</repository>
+    <screenshot small-thumbnail="https://raw.githubusercontent.com/reidellawfirm/searchlocation-nc-app/v1.0.1/screenshots/01-open-item-location-small.png">https://raw.githubusercontent.com/reidellawfirm/searchlocation-nc-app/v1.0.1/screenshots/01-open-item-location.png</screenshot>
     <dependencies>
         <nextcloud min-version="34" max-version="35"/>
     </dependencies>

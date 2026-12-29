@@ -1,6 +1,6 @@
 {
   "name": "searchlocation_nc_app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Open the containing folder from Nextcloud file search results",
   "private": true,
   "license": "AGPL-3.0-or-later",
